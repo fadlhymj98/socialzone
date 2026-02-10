@@ -20,12 +20,13 @@ Pengguna berinteraksi sebagai **warga zona**, bukan sebagai objek data.
 
 ## 🧭 Struktur Wilayah (FINAL)
 
+```
 Negara
-└── Zona (Barat / Timur)
-└── Provinsi
-└── Kabupaten
-└── Kecamatan
-
+ └── Zona (Barat / Timur)
+      └── Provinsi
+           └── Kabupaten
+                └── Kecamatan
+```
 
 ❌ Desa / RT / RW **DILARANG TOTAL**
 
@@ -58,7 +59,7 @@ Negara
 - Zona
 - Nasional
 
-> Feed selalu kontekstual, tidak acak, tidak viral-driven.
+> Feed selalu kontekstual, tidak acak, dan tidak viral-driven.
 
 ### 🏆 Rank Engine
 Rank berdasarkan kontribusi:
@@ -87,7 +88,7 @@ Contoh level:
 ### ⛓️ Blockchain Layer (Anchor)
 - Hash snapshot post
 - Hash snapshot rank
-- Tidak menyimpan data mentah di chain
+- Tidak menyimpan data mentah di blockchain
 
 ---
 
@@ -104,48 +105,55 @@ Contoh level:
 
 ## 📁 Struktur Project
 
-zoneapp/
+```
+socialzone/
 ├── main.go
 ├── handlers/
 ├── services/
 ├── models/
 ├── routes/
 ├── web/
-│ ├── templates/
-│ └── static/
+│   ├── templates/
+│   └── static/
 └── db/
-
+```
 
 ---
 
 ## 🔌 API (v1)
 
-Base URL:
+**Base URL**
+```
 /api/v1
-
+```
 
 ### Auth
+```
 POST /auth/challenge
 POST /auth/verify
-
+```
 
 ### User
+```
 GET /users/me
 GET /users/{username}
-
+```
 
 ### Feed
+```
 GET /feed?scope=district|zone|national
-
+```
 
 ### Post
+```
 POST /posts
-GET /posts/{id}
-
+GET  /posts/{id}
+```
 
 ### Rank
+```
 GET /ranks?scope=zone
-
+```
 
 ---
 
@@ -181,8 +189,8 @@ GET /ranks?scope=zone
 ## 📄 Lisensi
 
 Disarankan:
-- **AGPLv3** (public infrastructure)
-- atau **Apache 2.0** (adopsi luas)
+- **AGPLv3** — untuk infrastruktur publik
+- **Apache 2.0** — untuk adopsi luas
 
 ---
 
